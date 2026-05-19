@@ -1,0 +1,31 @@
+p {
+    color: black;
+}
+
+.red {
+    color: red;
+}
+
+#big {
+    font-size: 24px;
+}
+
+h3 {
+    text-align: center;
+}
+
+div p {
+    color: blue;
+}
+
+.parent span {
+    color: green;
+}
+
+a:hover {
+    color: orange;
+}
+
+.box .red {
+    font-weight: bold;
+}
